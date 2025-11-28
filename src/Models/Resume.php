@@ -25,6 +25,7 @@ class Resume extends Model
         'experience',
         'education',
         'userId',
+        'publicUrl',
     ];
 
     protected function casts(): array
